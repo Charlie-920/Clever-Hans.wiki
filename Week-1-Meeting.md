@@ -3,8 +3,8 @@
 | Item | Details |
 | --- | --- |
 | Week | Week 1 / First meeting |
-| Meeting date | To be added |
-| Meeting format | To be added |
+| Meeting date | 10 November 2026 |
+| Meeting format | In-person meeting in a library study pod |
 | Attendees | Chenxi Hu, Shujie Guo, Charlie Wu |
 | Main agenda | Select the project topic, allocate responsibilities, and plan the next steps |
 
