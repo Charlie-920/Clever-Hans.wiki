@@ -1,72 +1,72 @@
-# 第1周会议记录：选题与分工
+# Week 1 Meeting: Topic Selection and Task Allocation
 
-| 项目 | 内容 |
+| Item | Details |
 | --- | --- |
-| 周次 | 第1周 / 第一次会议 |
-| 会议日期 | 待补充 |
-| 会议形式 | 待补充 |
-| 出席者 | Chenxi Hu、Shujie Guo、Charlie Wu |
-| 主要议题 | 确定项目主题，制定成员分工与后续计划 |
+| Week | Week 1 / First meeting |
+| Meeting date | To be added |
+| Meeting format | To be added |
+| Attendees | Chenxi Hu, Shujie Guo, Charlie Wu |
+| Main agenda | Select the project topic, allocate responsibilities, and plan the next steps |
 
-## 选题讨论与决定
+## Topic Discussion and Decision
 
-小组最初讨论了几个候选主题，但担心这些方向可能与其他小组的选题重合。因此，大家结合 ChatGPT 提供的新思路继续发散讨论，最终确定当前的 **Clever Hans** 主题。
+The group initially discussed several possible topics but was concerned that these might overlap with topics chosen by other groups. The members therefore explored further ideas with input from ChatGPT and ultimately selected the current **Clever Hans** topic.
 
-项目研究神经网络是否会依赖容易预测标签的简单线索，而没有学会物体本身的特征。具体使用 Fashion-MNIST，在图像中添加位置与服装类别关联的小白块，并训练小型 CNN；随后观察白块缺失或指向错误类别时，模型是否仍能正确分类。
+The project investigates whether neural networks rely on simple cues that predict a label instead of learning the features of the object itself. Using Fashion-MNIST, the group will add small white patches whose positions correspond to clothing categories and train a small CNN. The model will then be evaluated when the patch is missing or indicates the wrong category.
 
-本次确定了以下分工，并按下表安排后续工作。表中的截止日期均为 **2026 年的计划时间**，不代表任务已经完成。
+The group agreed on the responsibilities and schedule below. All deadlines are **planned dates in 2026** and do not indicate that the tasks have already been completed.
 
-## 成员分工与截止时间
+## Responsibilities and Deadlines
 
-### Charlie Wu：数据、文献、日志与视频剪辑
+### Charlie Wu: Data, Literature, Project Log, and Video Editing
 
-| 任务 | 计划内容 | 截止时间 |
+| Task | Planned work | Deadline |
 | --- | --- | --- |
-| 数据最小版 | 完成添加白块的函数、干净训练集、100% 白块训练集和干净测试集，先交给 Shujie | 11月16日 |
-| 数据完整版 | 准备 0% / 100% / 90% 三种训练条件，以及干净、一致、误导三种测试集；提供示例图与设计说明；完成后冻结数据代码 | 11月20日 |
-| 文献整理：Geirhos、Shah | 整理每篇文献的要点、与项目的关系，以及对各测试集的预测 | 11月22日 |
-| 文献整理：Zech | 补充 Zech 的阅读笔记 | 11月23日 |
-| NB3 练习题 | 编写 2–3 道预测题，答案从缓存的结果文件中读取 | 12月1–2日 |
-| 自己的视频片段 | 讲解数据设计与三种测试集，提前离线录制 | 12月1–2日 |
-| 自测 | 在 dl2026 中用干净 kernel 运行数据模块，并独立运行一遍 NB1 | 12月2日前 |
-| 项目日志 | 每次会议后当天更新；11月24日逐字记录假设；12月6日前收齐所有人的 AI 使用记录 | 全程维护，12月9日定稿 |
-| 视频剪辑 | 远程剪辑完整视频 | 12月7–9日 |
+| Minimum data version | Implement the patch function and prepare the clean training set, the 100% patch training set, and the clean test set; hand these over to Shujie first | 16 November |
+| Complete data version | Prepare the 0%, 100%, and 90% training conditions and the clean, consistent, and misleading test sets; provide example images and a design explanation; freeze the data code after completion | 20 November |
+| Literature notes: Geirhos and Shah | Summarise each paper's main points, its relevance to the project, and its predictions for each test set | 22 November |
+| Literature notes: Zech | Complete the notes on Zech's paper | 23 November |
+| NB3 exercises | Write 2-3 prediction questions, with answers read from cached result files | 1-2 December |
+| Individual video segment | Explain the data design and the three test sets; record the segment offline in advance | 1-2 December |
+| Independent checks | Run the data module in dl2026 with a fresh kernel and independently run NB1 | Before 2 December |
+| Project log | Update on the day of each meeting; record the hypotheses verbatim on 24 November; collect all members' AI usage records by 6 December | Maintain throughout; finalise on 9 December |
+| Video editing | Edit the complete video remotely | 7-9 December |
 
-### Shujie Guo：模型与训练核心
+### Shujie Guo: Model and Training
 
-| 任务 | 计划内容 | 截止时间 |
+| Task | Planned work | Deadline |
 | --- | --- | --- |
-| 检查数据模块 | 独立运行 Charlie 的数据代码，检查断言 | 11月22日 |
-| 模型与训练循环 | 实现小型 CNN，不使用全局平均池化；处理随机种子、结果缓存与 QUICK 模式 | 11月22日 |
-| NB1 基线 | 使用干净训练集，至少运行 3 个种子，调整学习率并分析波动 | 11月27日 |
-| 自己的视频片段 | 讲解模型与基线，将片段交给 Charlie | 12月6日 |
-| 最终测试 | 在 condaenv/dl2026 中用干净 kernel 运行，检查 QUICK 模式能否在 5 分钟内完成 | 12月9日 |
+| Data module check | Independently run Charlie's data code and check the assertions | 22 November |
+| Model and training loop | Implement a small CNN without global average pooling; handle random seeds, result caching, and QUICK mode | 22 November |
+| NB1 baseline | Use the clean training set, run at least 3 seeds, tune the learning rate, and analyse variation across runs | 27 November |
+| Individual video segment | Explain the model and baseline, then send the segment to Charlie | 6 December |
+| Final checks | Run with a fresh kernel in condaenv/dl2026 and check that QUICK mode finishes within 5 minutes | 9 December |
 
-### Chenxi Hu：实验与教学
+### Chenxi Hu: Experiments and Teaching
 
-| 任务 | 计划内容 | 截止时间 |
+| Task | Planned work | Deadline |
 | --- | --- | --- |
-| NB2 假设 | 在假设会议上确定，并先提交到 Git，再开始实验 | 11月24日 |
-| NB2 初步结果 | 发给 Charlie，用于设计 NB3 练习题 | 11月30日 |
-| NB2 实验 | 使用带白块的数据训练，在三种测试集上测试，单独调整学习率，并进行 90% 条件的敏感性检验 | 12月4日 |
-| 核对练习题答案 | NB2 结果定稿后，核对 Charlie 编写的练习题与答案 | 12月5日 |
-| 自己的视频片段 | 讲解结果与下一步，将片段交给 Charlie | 12月6日 |
-| NB3 教学 notebook | 整合 Charlie 的练习题，目标是让其他小组同学约 30 分钟完成 | 12月9日 |
-| 视频剪辑备份 | 如果英国时间 12月8日 18:00 仍没有视频初稿，由 Chenxi 接手剪辑 | 12月8日 |
+| NB2 hypotheses | Agree on the hypotheses at the hypothesis meeting and commit them to Git before starting experiments | 24 November |
+| Preliminary NB2 results | Send the results to Charlie to support the design of NB3 exercises | 30 November |
+| NB2 experiments | Train using data with white patches, evaluate on the three test sets, tune the learning rate separately, and run a sensitivity check for the 90% condition | 4 December |
+| Exercise answer check | Check Charlie's questions and answers after the NB2 results are finalised | 5 December |
+| Individual video segment | Explain the results and next steps, then send the segment to Charlie | 6 December |
+| NB3 teaching notebook | Integrate Charlie's exercises, aiming for students from another group to complete the notebook in about 30 minutes | 9 December |
+| Backup video editing | Take over editing if there is still no first draft by 18:00 UK time on 8 December | 8 December |
 
-## 全组计划
+## Group Schedule
 
-| 事项 | 计划时间 |
+| Activity | Planned date |
 | --- | --- |
-| 数据规格会议：确定白块大小、位置、90% 版本中其余 10% 的处理方式，并明确不使用数据增强 | 11月13日 |
-| 假设会议 | 11月24日 |
-| 完整试运行 | 12月5日 |
-| 最终提交：由 Shujie 或 Chenxi 提交并添加所有组员；Charlie 确认自己的名字在提交记录中 | 12月10日 |
+| Data specification meeting: agree on patch size, patch positions, how to handle the remaining 10% in the 90% version, and the decision not to use data augmentation | 13 November |
+| Hypothesis meeting | 24 November |
+| Complete trial run | 5 December |
+| Final submission: Shujie or Chenxi submits and adds all group members; Charlie checks that his name appears in the submission record | 10 December |
 
-工作衔接顺序：**Charlie 的数据 → Shujie 的模型与 NB1 → Chenxi 的 NB2 → NB3、视频与日志 → 提交**。
+Work sequence: **Charlie's data -> Shujie's model and NB1 -> Chenxi's NB2 -> NB3, video, and project log -> submission**.
 
-## 本次 AI 使用记录
+## AI Use During This Meeting
 
-本次讨论使用了 **ChatGPT** 辅助发散选题思路。小组在讨论原有候选主题、担心与其他组重合后，结合 ChatGPT 提供的新思路进一步讨论，最终由组员共同确定 Clever Hans 主题。
+The group used **ChatGPT** to help brainstorm possible project topics. After discussing the initial options and concerns about overlap with other groups, the members explored new ideas suggested by ChatGPT and jointly selected the Clever Hans topic.
 
-具体未采纳的 AI 输出及其原因尚未提供，后续根据实际使用情况补充。
+A specific rejected AI output and the reason for rejecting it have not yet been provided; these details will be added based on the group's actual use.

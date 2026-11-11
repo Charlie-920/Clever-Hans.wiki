@@ -1,13 +1,13 @@
-# Clever Hans 项目 Wiki
+# Clever Hans Project Wiki
 
-本 Wiki 用于记录 COMP3620 CW3 小组项目的会议、决策与分工。
+This wiki records meetings, decisions, and responsibilities for the COMP3620 CW3 group project.
 
-## 会议记录
+## Meeting Minutes
 
-- [第1周：选题与分工](Week-1-Meeting)
+- [Week 1: Topic Selection and Task Allocation](Week-1-Meeting)
 
-## 项目主题
+## Project Topic
 
-**Clever Hans：CNN 是否学会了服装特征，还是依赖白块线索？**
+**Clever Hans: Does a CNN learn clothing features or rely on a white patch cue?**
 
-使用 Fashion-MNIST 和小型 CNN，研究当人工添加的白块缺失或指向错误类别时，模型能否仍正确识别服装。
+Using Fashion-MNIST and a small CNN, the project investigates whether a model can still classify clothing correctly when an artificial white patch is missing or indicates the wrong category.
