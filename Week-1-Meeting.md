@@ -14,6 +14,8 @@ The group initially discussed several possible topics but was concerned that the
 
 The project investigates whether neural networks rely on simple cues that predict a label instead of learning the features of the object itself. Using Fashion-MNIST, the group will add small white patches whose positions correspond to clothing categories and train a small CNN. The model will then be evaluated when the patch is missing or indicates the wrong category.
 
+During Week 1, the group established a preliminary division of responsibilities and an overall project plan, reserving time for video recording, bug fixes, and final revisions before submission.
+
 The group agreed on the responsibilities and schedule below. All deadlines are **planned dates in 2026** and do not indicate that the tasks have already been completed.
 
 ## Responsibilities and Deadlines
