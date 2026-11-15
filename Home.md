@@ -6,6 +6,10 @@ This wiki records meetings, decisions, and responsibilities for the COMP3620 CW3
 
 - [Week 1: Topic Selection and Task Allocation](Week-1-Meeting)
 
+## Development Log
+
+- [Task updates and AI use](Development-Log)
+
 ## Project Topic
 
 **Clever Hans: Does a CNN learn clothing features or rely on a white patch cue?**
