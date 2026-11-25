@@ -16,3 +16,12 @@ Hugo ran the clean Fashion-MNIST baseline using a small CNN. Three learning rate
 The baseline used training seeds 0, 1 and 2. Mean test accuracy was 90.03%, with a sample standard deviation of 0.157 percentage points. Model checkpoints, training histories and data split indices were saved. QUICK mode completed locally in approximately 1.3 seconds. The final clean-kernel check in condaenv/dl2026 is still pending.
 
 [NB1 notebook](https://github.com/Charlie-920/Clever-Hans/blob/NB1/NB1_baseline.ipynb) | [Cached results](https://github.com/Charlie-920/Clever-Hans/tree/NB1/results/nb1/51d47e24908a)
+
+
+## 25 November 2026 - NB1 course environment check
+
+Hugo tested NB1 with QUICK = True in the dl2026 course environment, using Python 3.13.11 and PyTorch 2.10.0+cu130. All seven code cells executed in order without errors. Cached results and model weights loaded successfully, and the small training example completed.
+
+The notebook's internal timer reported 2.0 seconds. The notebook containing the saved course-environment outputs was uploaded to the NB1 branch.
+
+[Code change](https://github.com/Charlie-920/Clever-Hans/commit/c698944) | [NB1 notebook](https://github.com/Charlie-920/Clever-Hans/blob/NB1/NB1_baseline.ipynb)
