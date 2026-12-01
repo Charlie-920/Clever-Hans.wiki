@@ -1,5 +1,13 @@
 # Development Log
 
+## 1 December 2026 - Branch review
+
+Charlie checked the main, NB1 and NB2 branches against the course requirements.
+
+Codex ran NB1 and NB2 in fresh local kernels and checked the saved results.
+
+[NB1](https://github.com/Charlie-920/Clever-Hans/blob/c6989441df907049bf85d61d580d9f0e645b1c03/NB1_baseline.ipynb) | [NB2](https://github.com/Charlie-920/Clever-Hans/blob/242c0e7773f37306baeaf105ff56c74bb2a9d769/NB2_experiments.ipynb)
+
 ## 15 November 2026 - First Fashion-MNIST data handoff
 
 Charlie delivered the clean training set, the patched training set, and the clean test set.
