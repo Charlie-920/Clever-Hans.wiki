@@ -33,3 +33,11 @@ Hugo tested NB1 with QUICK = True in the dl2026 course environment, using Python
 The notebook's internal timer reported 2.0 seconds. The notebook containing the saved course-environment outputs was uploaded to the NB1 branch.
 
 [Code change](https://github.com/Charlie-920/Clever-Hans/commit/c698944) | [NB1 notebook](https://github.com/Charlie-920/Clever-Hans/blob/NB1/NB1_baseline.ipynb)
+
+## 2 December 2026 - NB1 improvements and course-environment verification
+
+Hugo updated NB1 with explanations, a seed-accuracy plot, clearer error messages, relative-path output and separate training/execution provenance. The original learning-rate protocol and cached baseline results were retained.
+
+The updated notebook was tested in the dl2026 course environment with Python 3.13.11 and PyTorch 2.10.0+cu130. All eight code cells executed in order without errors. Total elapsed time, including imports, was 4.40 seconds. The notebook and automatic execution record were uploaded to the NB1 branch.
+
+[Code change](https://github.com/Charlie-920/Clever-Hans/commit/9afeb77) | [Execution record](https://github.com/Charlie-920/Clever-Hans/blob/NB1/results/nb1/51d47e24908a/quick_run_record.json)
