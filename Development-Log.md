@@ -28,19 +28,25 @@ The notebook's internal timer reported 2.0 seconds. The notebook containing the 
 
 ## 25 November 2026 - NB2 hypotheses
 
-Chenxi committed H1 and H2 before running the NB2 experiments. They predict higher accuracy with the correct patch and lower accuracy when the patch indicates the wrong class.
+Chenxi wrote the NB2 research question and committed H1 and H2 before running experiments. H1 predicts higher accuracy when the white patch is in the correct class position than when it is absent. H2 predicts lower accuracy when the patch points to the wrong class, with some predictions following that false cue.
+
+The planned comparison keeps the same Fashion-MNIST test images and original labels across clean, correct-patch and wrong-patch conditions. In the wrong-patch condition, the indicated class is `(label + 1) % 10`.
 
 [Hypotheses commit](https://github.com/Charlie-920/Clever-Hans/commit/a7bb00f)
 
 ## 30 November 2026 - First NB2 experiment
 
-Chenxi implemented the white-patch experiment: independent learning-rate selection, three training seeds, clean/correct/wrong-patch tests, and an additional 90% patched / 10% clean condition. The first results were available for planning NB3 exercises.
+Chenxi implemented NB2 using the small CNN from NB1 and a fixed 50,000/10,000 train/validation split. Learning rates 0.0003, 0.001 and 0.003 were compared on patched validation data separately from NB1. The model was trained with seeds 0, 1 and 2, then evaluated on 10,000 clean, correct-patch and wrong-patch test images.
+
+An additional condition trained with 90% correctly patched and 10% clean images. The notebook also measured how often predictions followed a misleading patch. Its first results were available for planning the NB3 exercises.
 
 [Code change](https://github.com/Charlie-920/Clever-Hans/commit/d40588f)
 
 ## 1 December 2026 - NB2 saved results
 
-Chenxi reran NB2 and saved the checkpoints and `summary.json`. The selected learning rate was 0.003. Across three seeds, the 100% patched models averaged 41.10% on clean images, 4.48% on wrong-patch images, and followed the false patch on 88.58% of those images.
+Chenxi reran NB2 in a Python 3.11 Codespace and saved the model checkpoints and `summary.json`. The selected learning rate was 0.003. Across three seeds, the 100% patched models averaged 41.10% accuracy on clean images, 100.00% with a correct patch and 4.48% with a wrong patch. Predictions followed the false patch on 88.58% of wrong-patch images.
+
+With 90% patched / 10% clean training, mean clean accuracy was 85.44% and wrong-patch accuracy was 33.97%. These saved results replaced the earlier notebook figures and became the source for the displayed NB2 tables; they were not yet a check in the university course kernel.
 
 [Results change](https://github.com/Charlie-920/Clever-Hans/commit/956bff6) | [Cached results](https://github.com/Charlie-920/Clever-Hans/tree/NB2/results/nb2/d938485b180f)
 
@@ -60,8 +66,8 @@ The updated notebook was tested in the dl2026 course environment with Python 3.1
 
 ## 2 December 2026 - NB2 QUICK and seed analysis
 
-Chenxi added QUICK loading and per-seed results with mean and minimum–maximum ranges. In the local Python 3.11 environment, all 11 code cells ran in order without errors; wrong-patch accuracy under 100% patched training ranged from 0.20% to 11.15%. The `dl2026` course-kernel check is still pending.
+Chenxi added a `QUICK = True` entry point that loads the saved `summary.json` without downloading data or retraining. Results tables are now generated from the cache instead of being copied into fixed Markdown. The notebook displays each seed, its mean and its minimum–maximum range, and describes the 90% patched / 10% clean run as an additional condition rather than a wrong-position-patch check.
 
-Codex assisted with the QUICK code and explanation; Chenxi ran the notebook and checked its output.
+Chenxi ran QUICK in the local Python 3.11 environment: all 11 code cells executed in order without errors. Under 100% patched training, wrong-patch accuracy ranged from 0.20% to 11.15% across seeds, although correct-patch accuracy was 100% for each run. Codex assisted with the QUICK code and explanation; Chenxi inspected the output. Testing on the university `condaenv/dl2026` kernel remains pending.
 
 [Code change](https://github.com/Charlie-920/Clever-Hans/commit/b97b82b3ac35d2469175ddd7c09efaf87df88273) | [NB2 notebook](https://github.com/Charlie-920/Clever-Hans/blob/NB2/NB2_experiments.ipynb)
