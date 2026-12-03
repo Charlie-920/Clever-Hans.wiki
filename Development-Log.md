@@ -71,3 +71,9 @@ Chenxi added a `QUICK = True` entry point that loads the saved `summary.json` wi
 Chenxi ran QUICK in the local Python 3.11 environment: all 11 code cells executed in order without errors. Under 100% patched training, wrong-patch accuracy ranged from 0.20% to 11.15% across seeds, although correct-patch accuracy was 100% for each run. Codex assisted with the QUICK code and explanation; Chenxi inspected the output. Testing on the university `condaenv/dl2026` kernel remains pending.
 
 [Code change](https://github.com/Charlie-920/Clever-Hans/commit/b97b82b3ac35d2469175ddd7c09efaf87df88273) | [NB2 notebook](https://github.com/Charlie-920/Clever-Hans/blob/NB2/NB2_experiments.ipynb)
+
+## 3 December 2026 - Wiki backup and patch overlap
+
+Charlie requested a Wiki backup and a patch overlap table for Chenxi.
+
+Codex copied the Wiki and checked all 340 table rows against the raw training files.
