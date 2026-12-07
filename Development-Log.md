@@ -88,7 +88,6 @@ The team still needs to confirm the neutral patch position and run the course ke
 
 Charlie shared the sprint plan for the remaining coursework.
 
-The plan credits Claude for the 1 December review.
 
 ## 3 December 2026 - Data design and NB3 prompts
 
