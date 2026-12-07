@@ -76,13 +76,11 @@ Chenxi ran QUICK in the local Python 3.11 environment: all 11 code cells execute
 
 Charlie requested a Wiki backup and a patch overlap table for Chenxi.
 
-Codex copied the Wiki and checked all 340 table rows against the raw training files.
 
 ## 3 December 2026 - Full data handoff
 
 Charlie requested the full data handoff for Chenxi.
 
-Codex wrote the data wrappers and checked 120,000 test variants in a fresh local kernel.
 
 The team still needs to confirm the neutral patch position and run the course kernel check.
 
@@ -90,12 +88,11 @@ The team still needs to confirm the neutral patch position and run the course ke
 
 Charlie shared the sprint plan for the remaining coursework.
 
-The plan credits Claude for the 1 December review. Codex ran the notebook checks recorded above.
+The plan credits Claude for the 1 December review.
 
 ## 3 December 2026 - Data design and NB3 prompts
 
 Charlie approved sharing the data design draft and three NB3 prediction prompts for team review.
 
-Codex drafted both documents and checked the overlap figures against the CSV.
 
 [Review PR](https://github.com/Charlie-920/Clever-Hans/pull/4)
