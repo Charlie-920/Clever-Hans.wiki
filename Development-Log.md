@@ -95,3 +95,27 @@ Charlie approved sharing the data design draft and three NB3 prediction prompts 
 
 
 [Review PR](https://github.com/Charlie-920/Clever-Hans/pull/4)
+
+
+## 3 December 2026 - NB2 course environment check
+
+Chenxi ran NB2 with `QUICK = True` in the university `dl2026` environment. All 11 code cells executed in order without errors. The notebook loaded its saved results and displayed the three-seed measurements without downloading the dataset or retraining the models.
+
+The notebook with saved course-environment outputs was uploaded to the NB2 branch.
+
+[Code change](https://github.com/Charlie-920/Clever-Hans/commit/e180ab7) | [NB2 notebook](https://github.com/Charlie-920/Clever-Hans/blob/main/NB2_experiments.ipynb)
+
+## 7 December 2026 - NB3 tutorial and comparison experiment
+
+Chenxi added a teaching notebook designed for an approximately 30-minute activity. It retains Charlie's three original prediction questions and shows one Fashion-MNIST image in clean, correct-patch and wrong-patch forms. Students make predictions before revealing the model outputs and experimental answers.
+
+An additional model condition was trained using 90% correct patches and 10% wrong patches, with seeds 0, 1 and 2 and learning rate 0.003. On the misleading test set, models with a 10% clean remainder followed the false patch on 59.21% of images on average, compared with 4.63% for models with a 10% wrong-patch remainder. The model checkpoints and results were saved for the notebook's `QUICK` mode. All seven code cells ran without errors in the local Python 3.11 environment.
+
+[Code change](https://github.com/Charlie-920/Clever-Hans/commit/b739347) | [NB3 notebook](https://github.com/Charlie-920/Clever-Hans/blob/main/NB3_tutorial.ipynb)
+
+## 9 December 2026 - Course check and branch integration
+
+Chenxi ran NB3 with `QUICK = True` in the university `dl2026` environment. All seven code cells executed without errors using Python 3.13.11 and PyTorch 2.10.0+cu130. The cached demonstration took 4.24 seconds, and its reported results matched the saved NB2 and NB3 measurements. This checked the teaching notebook and cached outputs in the course environment; the additional models had been trained locally.
+
+NB1, NB2 and NB3 were merged into `main` through pull requests #5, #6 and #7. Before the NB3 merge, a machine-specific VS Code environment setting was removed from its branch.
+[NB3 course run](https://github.com/Charlie-920/Clever-Hans/commit/14830b2) | [NB3 merge](https://github.com/Charlie-920/Clever-Hans/pull/7)
