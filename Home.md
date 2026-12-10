@@ -8,7 +8,11 @@ This wiki records meetings, decisions, and responsibilities for the COMP3620 CW3
 
 ## Development Log
 
-- [Task updates and AI use](Development-Log)
+- [Task updates](Development-Log)
+
+## AI Use
+
+- [AI assistance record](AI-Use)
 
 ## Project Topic
 
