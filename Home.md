@@ -4,6 +4,7 @@ This wiki records meetings, decisions, and responsibilities for the COMP3620 CW3
 
 ## Meeting Minutes
 
+- [Five weekly library meetings](Meeting-Minutes)
 - [Week 1: Topic Selection and Task Allocation](Week-1-Meeting)
 
 ## Development Log
