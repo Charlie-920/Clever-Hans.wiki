@@ -68,7 +68,7 @@ The updated notebook was tested in the dl2026 course environment with Python 3.1
 
 Chenxi added a `QUICK = True` entry point that loads the saved `summary.json` without downloading data or retraining. Results tables are now generated from the cache instead of being copied into fixed Markdown. The notebook displays each seed, its mean and its minimum–maximum range, and describes the 90% patched / 10% clean run as an additional condition rather than a wrong-position-patch check.
 
-Chenxi ran QUICK in the local Python 3.11 environment: all 11 code cells executed in order without errors. Under 100% patched training, wrong-patch accuracy ranged from 0.20% to 11.15% across seeds, although correct-patch accuracy was 100% for each run. Codex assisted with the QUICK code and explanation; Chenxi inspected the output. Testing on the university `condaenv/dl2026` kernel remains pending.
+Chenxi ran QUICK in the local Python 3.11 environment: all 11 code cells executed in order without errors. Under 100% patched training, wrong-patch accuracy ranged from 0.20% to 11.15% across seeds, although correct-patch accuracy was 100% for each run. Codex reviewed NB2, flagged issues and bugs, and suggested fixes. Chenxi made the changes and checked NB2 again. Testing on the university `condaenv/dl2026` kernel remains pending.
 
 [Code change](https://github.com/Charlie-920/Clever-Hans/commit/b97b82b3ac35d2469175ddd7c09efaf87df88273) | [NB2 notebook](https://github.com/Charlie-920/Clever-Hans/blob/NB2/NB2_experiments.ipynb)
 
