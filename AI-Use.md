@@ -65,7 +65,9 @@ On 10 November, our group used ChatGPT to brainstorm project topics.
 
 On 15 November, Codex helped check the data loader and verify the images. On 1 December, Codex helped run checks on NB1 and NB2 and verified the saved results.
 
-I used a sprint plan drafted by Claude to review the remaining project tasks. On 3 December, Codex helped write the full data wrappers. It also drafted the data design notes and three prediction questions for NB3. The NB3 tutorial includes all three questions.
+On 2 December, I used Claude to draft a sprint plan. The plan helped our group divide the remaining tasks and set aside time for each one.
+
+On 3 December, Codex helped draft the data wrappers and design notes. It reviewed the wrappers and my submission notes. I designed and prepared three prediction questions for NB3 with help from Codex on the draft and a grammar check. The NB3 tutorial includes all three questions.
 
 On 10 December, I used Codex to draft my two-minute script and make five slides for my part of the video.
 
