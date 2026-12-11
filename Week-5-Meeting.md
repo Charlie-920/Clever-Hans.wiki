@@ -35,4 +35,8 @@ The group still needed to coordinate the three video segments and the final subm
 | --- | --- | --- |
 | Check the results and tutorial | Check that NB2 and NB3 use the saved results. Prepare the results segment for the group video. | Before submission |
 
+## Video Recording and Editing
+
+On 10 December, Charlie, Shujie, and Chenxi each recorded a video segment. The team combined the three recordings into one video.
+
 Retrospective notes written on 11 December 2026 using the project plan and the [Development Log](Development-Log).
