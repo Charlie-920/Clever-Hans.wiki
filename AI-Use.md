@@ -56,3 +56,31 @@ The white patches were generated programmatically using the project's data proce
 - [NB3 teaching notebook](https://github.com/Charlie-920/Clever-Hans/blob/main/NB3_tutorial.ipynb)
 - [NB2 saved experiment results](https://github.com/Charlie-920/Clever-Hans/tree/main/results/nb2)
 - [NB3 saved experiment results](https://github.com/Charlie-920/Clever-Hans/tree/main/results/nb3)
+
+## Charlie Wu — Data design, NB3 questions and video slides
+
+### Assistance received
+
+On 10 November, our group used ChatGPT to brainstorm project topics.
+
+On 15 November, Codex helped check the data loader and verify the images. On 1 December, Codex helped run checks on NB1 and NB2 and verified the saved results.
+
+I used a sprint plan drafted by Claude to review the remaining project tasks. On 3 December, Codex helped write the full data wrappers. It also drafted the data design notes and three prediction questions for NB3. The NB3 tutorial includes all three questions.
+
+On 10 December, I used Codex to draft my two-minute script and make five slides for my part of the video.
+
+### Verification
+
+Codex checked all 340 patch overlap counts against the raw training files. It checked 120,000 test image variants in a fresh local kernel. It also checked that the saved split and clean mask matched the earlier NB2 run.
+
+- [Development Log](Development-Log)
+- [Data handoff and checks](https://github.com/Charlie-920/Clever-Hans/blob/main/docs/data-handoff.md)
+- [NB3 tutorial](https://github.com/Charlie-920/Clever-Hans/blob/main/NB3_tutorial.ipynb)
+
+### Data and image sources
+
+The slide examples use clothing images from Fashion-MNIST. The data code adds the white squares. The slide results come from the saved NB2 results.
+
+- [Fashion-MNIST dataset](https://github.com/zalandoresearch/fashion-mnist)
+- [Patch code](https://github.com/Charlie-920/Clever-Hans/blob/main/fashion_data.py)
+- [NB2 saved results](https://github.com/Charlie-920/Clever-Hans/tree/main/results/nb2)
